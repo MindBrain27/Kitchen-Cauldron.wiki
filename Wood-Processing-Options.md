@@ -1,6 +1,6 @@
 Here you will find wood processing options. Some entries may have significantly more coverage than others, due to how they work or what I know.
 
-## ElementalCraft - Air Mill Grindstone (its something else)
+## ElementalCraft - Sawing (its something else)
 
 Elementalcraft offers full wood processing support which first strips wood or logs then turns stripped items into planks giving a x6 output.
 
