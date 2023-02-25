@@ -2,6 +2,8 @@
 
 Note that both this wiki and modpack will be consistently under development expect changes.
 
+Navigate through different pages of the wiki using the sidebar to the right.
+
 Kitchen Cauldron is a pack designed with basically only magical and exploration mods. No power systems, no RF, FE, EU. There are some non magical mods as well, like storage options and so on, but no electronics! There is a ton of things to explore like new dungeons, new bosses, new dimensions, however there are no biome specific mods added, keeping terrain generation as natural as possible for 1.19.2. There is a very intensive end game available if desired but this is in no way an expert mode pack.
 
 Minor recipe tweaks exist for some things to include some more magical materials but nothing crazy, this is in no way an expert mode pack. However, there are some very end game ridiculous recipes for all creative items and the Angel Ring involving Extended Crafting and just about every resource available.
