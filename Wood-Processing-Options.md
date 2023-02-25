@@ -1,4 +1,4 @@
-# Wood Processing Options
+Here you will find wood processing options. Some entries may have significantly more coverage than others, due to how they work or what I know.
 
 ## ElementalCraft - Air Mill Grindstone (its something else)
 
