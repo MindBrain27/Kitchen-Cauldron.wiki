@@ -7,3 +7,4 @@
 * [Generation Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options)
 * * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#occultism---miners)
 * * [Ars Nouveau - Drygmy](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#ars-nouveau---drygmy)
+* * [Botania - Mana Pool](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#botania---mana-pool)
