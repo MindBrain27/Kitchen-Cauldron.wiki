@@ -1,6 +1,6 @@
-Crafting The Ultimate Ingot and the Angel Ring.
+## Crafting The Ultimate Ingot and the Angel Ring.
 
-These recipes could change due to certain mods being added or removed in the future, but this will always be the general idea.
+These recipes could change due to certain mods being added or removed in the future, but this will always be the general idea. Some things may look impossible to obtain in a large scale like Astral Dust and Steeleaf, some custom recipes have been added to ensure The Ultimate Ingot is not too overly absurd for certain items.
 
 ### The Ultimate Ingot
 
