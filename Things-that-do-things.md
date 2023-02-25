@@ -1,4 +1,4 @@
-# Processing Options
+# Ore Processing Options
 
 Here you will find ore and wood processing options. Some entries may have significantly more coverage than others, due to how they work or what I know.
 
@@ -25,6 +25,16 @@ If the projectile hits a block and there are no crushing recipes (logs), crushin
 If the projectile hits a mob, Crush also deals (9) damage to mobs. If a mob dies from the projectile, its drops will be placed in your inventory and even cooked if the drops have a smelting recipe.
 
 There is a quest blurb explaining this spell in game. If you're lucky you may even find it in a Caster Tome as loot...
+
+# Wood Processing Options
+
+## ElementalCraft - Air Mill Grindstone (its something else)
+
+Elementalcraft offers full wood processing support which first strips wood or logs then turns stripped items into planks giving a x6 output.
+
+## Farmer's Delight - Chopping
+
+Farmer's Delight allows easy stripping of logs or wood on the Cutting Board using an Axe of any kind. This also gives a byproduct of Tree Bark, useful for a few things.
 
 # Generation Options
 
