@@ -1,6 +1,6 @@
 # Processing Options
 
-Here you will find things like ore and wood processing options, resource generation options, and some other things like that. Some entries may have significantly more coverage than others, due to how they work or what I know.
+Here you will find ore and wood processing options. Some entries may have significantly more coverage than others, due to how they work or what I know.
 
 ## Occultism - Crusher Spirits
 
@@ -25,3 +25,11 @@ If the projectile hits a block and there are no crushing recipes (logs), crushin
 If the projectile hits a mob, Crush also deals (9) damage to mobs. If a mob dies from the projectile, its drops will be placed in your inventory and even cooked if the drops have a smelting recipe.
 
 There is a quest blurb explaining this spell in game. If you're lucky you may even find it in a Caster Tome as loot...
+
+# Generation Options
+
+Here you will find some resource generation options. Some entries may have significantly more coverage than others, due to how they work or what I know.
+
+## Occultism - Miners
+
+Occultism is going to be extremely helpful for automating mining, full ore support has been added, and even some help within other dimensions. There are 4 tiers of Miners, with higher tiers accessing more materials and operating faster. The Miners do have durability, however there are a few ways to deal with that, like an Eternal Stella from Forbidden & Arcanus to negate durability all together, or repairing it in a Blood Chest from EvilCraft.
