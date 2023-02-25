@@ -18,4 +18,4 @@ While not quite exactly a generation source, this can be paired with any Cobbles
 
 Place the block you would like as the output (Nagastone, Shiverstone, Lunar Stone...) underneath the Mana Pool as a catalyst. Toss in Stone to transform the Stone into the same type as the catalyst. For Stone type materials the input required is Stone, for Cobblestone type materials the input required is Cobblestone.
 
-Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the Issues tab.
+Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the [Issues](https://github.com/MindBrain27/Kitchen-Cauldron/issues) tab.
