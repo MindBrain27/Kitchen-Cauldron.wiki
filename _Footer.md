@@ -1,1 +1,1 @@
-See: [Things that do things.](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Things-that-do-things)
+[Back Home](https://github.com/MindBrain27/Kitchen-Cauldron/wiki)
