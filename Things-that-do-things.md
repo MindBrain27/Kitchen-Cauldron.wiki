@@ -1,6 +1,6 @@
 # Processing Options
 
-Here you will find things like ore and wood processing options, resource generation options, and some other things like that.
+Here you will find things like ore and wood processing options, resource generation options, and some other things like that. Some entries may have significantly more coverage than others, due to how they work or what I know.
 
 ## Occultism - Crusher Spirits
 
