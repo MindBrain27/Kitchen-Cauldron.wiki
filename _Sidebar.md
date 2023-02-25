@@ -4,6 +4,7 @@
 ***
 * [Ore Processing](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options)
 * * [Occultism - Crusher Spirits](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options#occultism---crusher-spirits)
+* * [Ars Nouveau - Crush Glyph](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options#ars-nouveau---crush-glyph)
 * [Wood Processing Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options)
 * [Generation Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options)
 * * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#occultism---miners)
