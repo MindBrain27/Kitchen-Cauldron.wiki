@@ -1,0 +1,15 @@
+# Generation Options
+
+Here you will find some resource generation options. Some entries may have significantly more coverage than others, due to how they work or what I know.
+
+## Occultism - Miners
+
+Occultism is going to be extremely helpful for automating mining, full ore support has been added, and even some help within other dimensions. There are 4 tiers of Miners, with higher tiers accessing more materials and operating faster. The Miners do have durability, however there are a few ways to deal with that, like an Eternal Stella from Forbidden & Arcanus to negate durability all together, or repairing it in a Blood Chest from EvilCraft.
+
+## Ars Nouveau - Drygmy
+
+A Drygmy will generate mob drops from nearby mobs as if they were killed, without killing them at the cost of some Source. This can also be done with mobs inside of a Containment Jar, allowing for a neat, tidy, lag free mob farm. Note that only items that appear in the JEI mob drops can be produced, things like Nether Stars, Wilden Tributes and most boss drops cannot be, but things like Blaze Rods and Wither Skeleton Skulls are no problem. You will also get a couple forms of solidified experience you can use to gain experience.
+
+Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source.
+
+Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on.
