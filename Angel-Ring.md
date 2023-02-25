@@ -4,7 +4,7 @@ These recipes could change due to certain mods being added or removed in the fut
 
 ### The Ultimate Ingot
 
-Made from basically every main ingot or gem resource available in the modpack.
+Made from basically every main ingot or gem resource available in the modpack. A ridiculous amount of The Ultimate Ingot will be required to craft all creative items (many stacks).
 
 ![ingot](https://user-images.githubusercontent.com/74363414/221368651-57190845-fa9a-4ec0-afca-7c744ebd6b92.PNG)
 
