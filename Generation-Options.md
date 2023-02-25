@@ -11,3 +11,11 @@ A Drygmy will generate mob drops from nearby mobs as if they were killed, withou
 Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source.
 
 Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on.
+
+## Botania - Mana Pool
+
+While not quite exactly a generation source, this can be paired with any Cobblestone or Stone generation sources to branch into many different building blocks. Custom recipes have been added to help obtain most standard building blocks.
+
+Place the block you would like as the output (Nagastone, Shiverstone, Lunar Stone...) underneath the Mana Pool as a catalyst. Toss in Stone to transform the Stone into the same type as the catalyst. For Stone type materials the input required is Stone, for Cobblestone type materials the input required is Cobblestone.
+
+Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the Issues tab.
