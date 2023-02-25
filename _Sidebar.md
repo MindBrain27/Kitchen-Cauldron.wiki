@@ -1,4 +1,4 @@
-* [HOME](https://github.com/MindBrain27/Kitchen-Cauldron/wiki)
+* [Home](https://github.com/MindBrain27/Kitchen-Cauldron/wiki)
 ***
 * [Angel Ring](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Angel-Ring)
 ***
