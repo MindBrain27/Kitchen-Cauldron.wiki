@@ -18,7 +18,7 @@ Obtaining The Undergarden ores using a Forgotten Pickaxe as the input.
 
 A Dimensional Mineshaft having its outputs run through a Hopper into a Stable Wormhole, going directly into the Occultism storage system.
 
-![mineshaft x](https://user-images.githubusercontent.com/74363414/221704401-2750d0c6-53d2-4ad9-aea3-275ca5f8f2ea.PNG)
+![mineshaft x](https://user-images.githubusercontent.com/74363414/221705921-09034f3a-d275-4ec0-96f6-610fc7724083.PNG)
 
 ## Ars Nouveau - Drygmy
 
