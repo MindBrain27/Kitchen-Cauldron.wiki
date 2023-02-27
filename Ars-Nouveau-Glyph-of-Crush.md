@@ -6,7 +6,7 @@ Projectile -> Crush -> Crush -> Smelt -> Break -> Extract -> Item Pickup
 
 ![ars crush 2](https://user-images.githubusercontent.com/74363414/221713451-c2d16f39-a873-4f52-bc62-ccec6a5b2551.PNG)
 
-This may look strange for an ore processing spell, that would be because it does so much more than just that. It was created to harvest Glass from Stone. Ore processing was a bonus, along with many other effects on other blocks as well, like Charcoal from Logs, and damaging mobs while placing their loot in your inventory, even cooking dropped raw foods.
+This may look strange for an ore processing spell, that would be because it does so much more than just that. It was created to harvest Glass from Stone. Ore processing was a bonus, along with many other effects on other blocks as well, like Charcoal from logs, and damaging mobs while placing their loot in your inventory, even cooking dropped raw foods.
 
 To break this down a bit this is what happens, the projectile will crush the block it hits twice, so Stone turns to Gravel and Gravel turns to Sand. The Sand is then Smelted into Glass which is then broken using Silk Touch (Extract). Item Pickup places the resulting items into your inventory.
 
