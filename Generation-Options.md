@@ -4,7 +4,9 @@ Here you will find some resource generation options. Some entries may have signi
 
 ![miners 1](https://user-images.githubusercontent.com/74363414/221700029-cc9ba003-5656-48a2-a373-edc225138917.PNG)
 
-Occultism is going to be extremely helpful for automating mining, full ore support has been added, and even some help within other dimensions. There are 4 tiers of Miners (and some dimension specific methods), with higher tiers accessing more materials and operating faster. The Miners do have durability, however there are a few ways to deal with that, like an Eternal Stella from Forbidden & Arcanus to negate durability all together, or repairing it in a Blood Chest from EvilCraft.
+Occultism is going to be extremely helpful for automating mining, full ore support has been added, and even some help within other dimensions. There are 4 tiers of Miners (and some dimension specific methods), with higher tiers accessing more materials and operating faster.
+
+The Miners do have durability, however there are a few ways to deal with that, like an Eternal Stella from Forbidden & Arcanus to negate durability all together, or repairing it in a Blood Chest from EvilCraft. Below are some example inputs and outputs, some custom inputs for obtaining ores from Blue Skies and The Undergarden have been integrated.
 
 ![miners 2](https://user-images.githubusercontent.com/74363414/221700045-10337f62-d2dd-40f1-aea0-15e7c23586ab.PNG)
 ![miners 3](https://user-images.githubusercontent.com/74363414/221700047-0fb887a0-52a5-4779-9eba-bcbf2962b3b6.PNG)
