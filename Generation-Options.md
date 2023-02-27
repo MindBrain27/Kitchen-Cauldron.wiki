@@ -15,7 +15,9 @@ Note that only items that appear in the JEI mob drops can be produced, things li
 
 Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source.
 
-Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on.
+Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on. Below is an example of a Blaze inside a Containment Jar, acting as a light source.
+
+![containment blaze](https://user-images.githubusercontent.com/74363414/221697235-2eebc301-98b9-43c2-8557-852c4049a92e.PNG)
 
 ## Botania - Mana Pool
 
