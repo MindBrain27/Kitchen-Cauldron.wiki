@@ -11,6 +11,7 @@ The Miners do have durability, however there are a few ways to deal with that, l
 ![miners 2](https://user-images.githubusercontent.com/74363414/221700045-10337f62-d2dd-40f1-aea0-15e7c23586ab.PNG)
 
 Obtaining The Undergarden ores using a Forgotten Pickaxe as the input.
+
 ![miners 3](https://user-images.githubusercontent.com/74363414/221700047-0fb887a0-52a5-4779-9eba-bcbf2962b3b6.PNG)
 
 ## Ars Nouveau - Drygmy
