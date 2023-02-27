@@ -10,5 +10,5 @@
 * * [Farmer's Delight - Chopping](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options#farmers-delight---chopping)
 * [Generation Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options)
 * * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#occultism---miners)
-* * [Ars Nouveau - Drygmy](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#ars-nouveau---drygmy)
+* * [Ars Nouveau - Drygmy](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ars-Nouveau-Drygmy)
 * * [Botania - Mana Pool](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Botania-Mana-Pool-(stonegen))
