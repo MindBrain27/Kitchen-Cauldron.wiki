@@ -3,7 +3,7 @@
 * [Angel Ring](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Angel-Ring)
 ***
 * [Ore Processing](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options)
-* * [Occultism - Crusher Spirits](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options#occultism---crusher-spirits)
+* * [Occultism - Crusher Spirits](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Occultism-Crusher-Spirits)
 * * [Ars Nouveau - Glyph of Crush](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ars-Nouveau-Glyph-of-Crush)
 * [Wood Processing Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options)
 * * [ElementalCraft - Sawing](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/ElementalCraft-Sawing)
