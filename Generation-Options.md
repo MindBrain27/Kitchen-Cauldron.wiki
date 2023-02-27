@@ -72,4 +72,8 @@ Lunar Cobblestone as a catalyst and output, Cobblestone as an input.
 
 ![botania stonegen 3](https://user-images.githubusercontent.com/74363414/221695459-284d99ed-4585-4aed-b49d-05587273601c.PNG)
 
+Easily automatable, a Hovering Hourglass from Botania as a timer that sets off a Dropper to drop Stone into the Mana Pool.
+
+![stonegen x](https://user-images.githubusercontent.com/74363414/221707798-44521331-f2ca-4bd5-ab7c-3aefd2dda0a6.PNG)
+
 Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the [Issues](https://github.com/MindBrain27/Kitchen-Cauldron/issues) tab.
