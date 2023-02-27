@@ -16,10 +16,10 @@ Also note that certain mobs can still be interacted with while inside the Contai
 
 While not quite exactly a generation source, this can be paired with any Cobblestone or Stone generation sources to branch into many different building blocks. Custom recipes have been added to help obtain most standard building blocks.
 
-Place the block you would like as the output (Nagastone, Shiverstone, Lunar Stone...) underneath the Mana Pool as a catalyst. Toss in Stone to transform the Stone into the same type as the catalyst. For Stone type materials the input required is Stone, for Cobblestone type materials the input required is Cobblestone.
-
-Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the [Issues](https://github.com/MindBrain27/Kitchen-Cauldron/issues) tab.
+Place the block you would like as the output (Nagastone, Shiverstone, Lunar Stone...) underneath the Mana Pool as a catalyst. Toss in Stone to transform the Stone into the same type as the catalyst. For Stone type materials the input required is Stone, for Cobblestone type materials the input required is Cobblestone. Some examples can be seen below.
 
 ![botania stonegen 1](https://user-images.githubusercontent.com/74363414/221695434-87de5e6c-1a80-4b96-985c-f783340b2949.PNG)
 ![botania stonegen 2](https://user-images.githubusercontent.com/74363414/221695445-2420cb76-2710-4f72-89ec-999aba18f6ed.PNG)
 ![botania stonegen 3](https://user-images.githubusercontent.com/74363414/221695459-284d99ed-4585-4aed-b49d-05587273601c.PNG)
+
+Note this is not present for every block possible, if you would like additional blocks added just make a suggestion in the [Issues](https://github.com/MindBrain27/Kitchen-Cauldron/issues) tab.
