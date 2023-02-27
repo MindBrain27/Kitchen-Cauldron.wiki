@@ -17,3 +17,5 @@ If the projectile hits a block and there are no crushing recipes (logs), crushin
 If the projectile hits a mob, Crush also deals (9) damage to mobs. If a mob dies from the projectile, its drops will be placed in your inventory and even cooked if the drops have a smelting recipe.
 
 There is a quest blurb explaining this spell in game. If you're lucky you may even find it in a Caster Tome as loot...
+
+![ars caster ](https://user-images.githubusercontent.com/74363414/221714084-a6c3a17b-d0a0-4669-8473-ce73502bb421.PNG)
