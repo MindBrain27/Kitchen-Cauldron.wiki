@@ -4,8 +4,8 @@ ElementalCraft offers full wood processing support which first strips logs or wo
 
 Logs or wood will be stripped first.
 
-![sawing 2](https://user-images.githubusercontent.com/74363414/221712049-c5ef0543-968c-43d3-b97a-ad2024f26ce7.PNG)
+![sawing 3](https://user-images.githubusercontent.com/74363414/221712057-ac25d15a-f36c-48f7-b099-9b233c8835a9.PNG)
 
 Stripped logs or stripped wood will be cut into into 6 planks.
 
-![sawing 3](https://user-images.githubusercontent.com/74363414/221712057-ac25d15a-f36c-48f7-b099-9b233c8835a9.PNG)
+![sawing 2](https://user-images.githubusercontent.com/74363414/221712049-c5ef0543-968c-43d3-b97a-ad2024f26ce7.PNG)
