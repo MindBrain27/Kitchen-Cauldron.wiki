@@ -7,7 +7,7 @@
 * * [Ars Nouveau - Crush Glyph](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ore-Processing-Options#ars-nouveau---crush-glyph)
 * [Wood Processing Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options)
 * * [ElementalCraft - Sawing](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/ElementalCraft-Sawing)
-* * [Farmer's Delight - Chopping](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options#farmers-delight---chopping)
+* * [Farmer's Delight - Chopping](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Farmer's-Delight-Chopping)
 * [Generation Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options)
 * * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Occultism-Miners)
 * * [Ars Nouveau - Drygmy](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ars-Nouveau-Drygmy)
