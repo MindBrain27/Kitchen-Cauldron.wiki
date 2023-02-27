@@ -1,0 +1,23 @@
+![drygmy](https://user-images.githubusercontent.com/74363414/221697598-44c9e0ad-054d-43a1-aa70-b95e8ba2309a.PNG)
+
+A Drygmy will generate mob drops from nearby mobs as if they were killed, without killing them at the cost of some Source. This can also be done with mobs inside of a Containment Jar, allowing for a neat, tidy, lag free mob farm.
+
+Note that only items that appear in the JEI mob drops can be produced, things like Nether Stars, Wilden Tributes and most boss drops cannot be, but things like Blaze Rods and Wither Skeleton Skulls are no problem. You will also get a couple forms of solidified experience you can use to gain experience. An example is shown below of obtainable items from a Wither Skeleton, and the fact that there are no obtainable items from a Wither.
+
+![jei drops ws](https://user-images.githubusercontent.com/74363414/221695891-a9dfa259-b072-42a1-9fb6-fb17eddc6d47.PNG)
+
+![jei drops wither](https://user-images.githubusercontent.com/74363414/221696207-398b2889-5f50-41fb-b28a-7875ae70f65d.PNG)
+
+Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier, and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source. Below are some examples of getting a mob inside a Containment Jar.
+
+![containment 1](https://user-images.githubusercontent.com/74363414/221698937-ae10e81a-bd5d-49ba-80cc-2d5c508cbdb4.PNG)
+
+![containment 2](https://user-images.githubusercontent.com/74363414/221698950-c5cb6290-d68d-4bf7-9cd3-0c0c9e21a8d5.PNG)
+
+![containment 3](https://user-images.githubusercontent.com/74363414/221698957-9c16c595-0697-4be8-9fa1-ec1489343f7b.PNG)
+
+![containment 4](https://user-images.githubusercontent.com/74363414/221699377-81367a62-a13c-42ba-8aef-c3d26ef0f2a1.PNG)
+
+Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on. Below is an example of a Blaze inside a Containment Jar, acting as a light source.
+
+![containment blaze](https://user-images.githubusercontent.com/74363414/221697235-2eebc301-98b9-43c2-8557-852c4049a92e.PNG)
