@@ -6,6 +6,8 @@ Occultism is going to be extremely helpful for automating mining, full ore suppo
 
 ## Ars Nouveau - Drygmy
 
+![drygmy](https://user-images.githubusercontent.com/74363414/221697598-44c9e0ad-054d-43a1-aa70-b95e8ba2309a.PNG)
+
 A Drygmy will generate mob drops from nearby mobs as if they were killed, without killing them at the cost of some Source. This can also be done with mobs inside of a Containment Jar, allowing for a neat, tidy, lag free mob farm.
 
 Note that only items that appear in the JEI mob drops can be produced, things like Nether Stars, Wilden Tributes and most boss drops cannot be, but things like Blaze Rods and Wither Skeleton Skulls are no problem. You will also get a couple forms of solidified experience you can use to gain experience. An example is shown below of obtainable items from a Wither Skeleton, and the fact that there are no obtainable items from a Wither.
