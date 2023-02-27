@@ -9,6 +9,6 @@
 * * [ElementalCraft - Sawing](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options#elementalcraft---sawing)
 * * [Farmer's Delight - Chopping](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Wood-Processing-Options#farmers-delight---chopping)
 * [Generation Options](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options)
-* * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Generation-Options#occultism---miners)
+* * [Occultism - Miners](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Occultism-Miners)
 * * [Ars Nouveau - Drygmy](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Ars-Nouveau-Drygmy)
 * * [Botania - Mana Pool](https://github.com/MindBrain27/Kitchen-Cauldron/wiki/Botania-Mana-Pool-(stonegen))
