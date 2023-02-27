@@ -1,0 +1,1 @@
+Farmer's Delight allows easy stripping of logs or wood on the Cutting Board using an Axe of any kind. This also gives a byproduct of Tree Bark, useful for a few things.
