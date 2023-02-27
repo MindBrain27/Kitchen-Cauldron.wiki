@@ -2,4 +2,4 @@
 
 Farmer's Delight allows easy stripping of logs or wood on the Cutting Board using an Axe of any kind. This also gives a byproduct of Tree Bark, useful for a few things.
 
-Just place a log or wood on the Cutting Table and right click while holding an Axe of any kind. Holding your logs or wood in your off hand will allow you to just hold down right click.
+Just place a log or wood on the Cutting Table and right click while holding an Axe. Holding your logs or wood in your off hand will allow you to just hold down right click.
