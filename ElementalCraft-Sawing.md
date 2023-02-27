@@ -1,0 +1,1 @@
+Elementalcraft offers full wood processing support which first strips wood or logs then turns stripped items into planks giving a x6 output.
