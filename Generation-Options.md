@@ -15,7 +15,11 @@ Note that only items that appear in the JEI mob drops can be produced, things li
 ![jei drops ws](https://user-images.githubusercontent.com/74363414/221695891-a9dfa259-b072-42a1-9fb6-fb17eddc6d47.PNG)
 ![jei drops wither](https://user-images.githubusercontent.com/74363414/221696207-398b2889-5f50-41fb-b28a-7875ae70f65d.PNG)
 
-Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source.
+Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier, and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source. Below are some examples of getting a mob inside a Containment Jar.
+
+![containment 1](https://user-images.githubusercontent.com/74363414/221698937-ae10e81a-bd5d-49ba-80cc-2d5c508cbdb4.PNG)
+![containment 2](https://user-images.githubusercontent.com/74363414/221698950-c5cb6290-d68d-4bf7-9cd3-0c0c9e21a8d5.PNG)
+![containment 3](https://user-images.githubusercontent.com/74363414/221698957-9c16c595-0697-4be8-9fa1-ec1489343f7b.PNG)
 
 Also note that certain mobs can still be interacted with while inside the Containment Jar. Chickens will still lay eggs in the world, Sheep will still eat Grass Blocks underneath them and can be Sheared, Cows can be Milked, a Blaze turns into a powerful light source, and so on. Below is an example of a Blaze inside a Containment Jar, acting as a light source.
 
