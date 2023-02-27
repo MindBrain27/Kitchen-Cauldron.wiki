@@ -6,7 +6,12 @@ Occultism is going to be extremely helpful for automating mining, full ore suppo
 
 ## Ars Nouveau - Drygmy
 
-A Drygmy will generate mob drops from nearby mobs as if they were killed, without killing them at the cost of some Source. This can also be done with mobs inside of a Containment Jar, allowing for a neat, tidy, lag free mob farm. Note that only items that appear in the JEI mob drops can be produced, things like Nether Stars, Wilden Tributes and most boss drops cannot be, but things like Blaze Rods and Wither Skeleton Skulls are no problem. You will also get a couple forms of solidified experience you can use to gain experience.
+A Drygmy will generate mob drops from nearby mobs as if they were killed, without killing them at the cost of some Source. This can also be done with mobs inside of a Containment Jar, allowing for a neat, tidy, lag free mob farm.
+
+Note that only items that appear in the JEI mob drops can be produced, things like Nether Stars, Wilden Tributes and most boss drops cannot be, but things like Blaze Rods and Wither Skeleton Skulls are no problem. You will also get a couple forms of solidified experience you can use to gain experience. An example is shown below of obtainable items from a Wither Skeleton, and the fact that there are no obtainable items from a Wither.
+
+![jei drops ws](https://user-images.githubusercontent.com/74363414/221695891-a9dfa259-b072-42a1-9fb6-fb17eddc6d47.PNG)
+![jei drops wither](https://user-images.githubusercontent.com/74363414/221696207-398b2889-5f50-41fb-b28a-7875ae70f65d.PNG)
 
 Getting a mob inside of a Containment Jar is not too difficult, depending on the mob type. A Tablet of Containment must be used on a Ritual Brazier and the mob + Containment Jar must be within 3 blocks of the Ritual Brazier. The first mob captured is free, others require Source.
 
