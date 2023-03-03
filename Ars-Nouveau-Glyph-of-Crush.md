@@ -1,6 +1,6 @@
 ![ars crush 1](https://user-images.githubusercontent.com/74363414/221713158-ea69cfdd-fdde-4fb5-b842-4f9ba0f11eef.PNG)
 
-Ars Nouveau offer ore processing in the way of crushing ores into dusts with spells. You can actually create a spell that will shoot a projectile at an ore in the world, crush it into dusts, smelt those dusts, then place the ingots in your inventory directly. I will also state that this **IS NOT** the most effective way to process ores using spells, this is just a very strange example of what can be done.
+Ars Nouveau offers ore processing in the way of crushing ores into dusts with spells. You can actually create a spell that will shoot a projectile at an ore in the world, crush it into dusts, smelt those dusts, then place the ingots in your inventory directly. I will also state that this **IS NOT** the most effective way to process ores using spells, this is just a very strange example of what can be done.
 
 Projectile -> Crush -> Crush -> Smelt -> Break -> Extract -> Item Pickup
 
